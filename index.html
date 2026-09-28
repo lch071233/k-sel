@@ -1,0 +1,31 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#124b3b"><title>큰솔아이 처방전 — 교실의 고민에서 오늘의 수업까지</title><meta name="description" content="교실 상황에 맞는 첫 대응과 사회정서교육 활동을 출처와 함께 제안합니다."><link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="styles.css"></head><body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="./" class="brand" aria-label="큰솔아이 처방전 처음으로"><span class="brand-face"><img src="keunsol.png" alt=""></span><span>큰솔아이 <b>처방전</b></span></a>
+      <span class="header-note">교실 고민을 수업의 실마리로</span>
+      <a href="guide.html" class="header-guide">이용 안내 ↗</a>
+    </div>
+  </header>
+  <main id="main">
+    <div class="stepper" aria-label="진행 단계"><span id="s1" class="current"><b>1</b> 고민 나누기</span><i></i><span id="s2"><b>2</b> 조금 더 듣기</span><i></i><span id="s3"><b>3</b> 오늘의 처방</span></div>
+    <section id="entry" class="entry-screen">
+      <div class="entry-shell">
+        <div class="entry-copy"><p class="overline">FOR TEACHERS · 오늘의 큰솔아이</p><h1>선생님,<br>오늘 교실은 어땠나요?</h1><p>딱 맞는 답을 찾으려 애쓰지 않으셔도 돼요.<br>있었던 일을 편하게 적어 주세요. 함께 다음 한 걸음을 찾아볼게요.</p></div>
+        <img class="hero-mascot" src="keunsol.png" alt="웃으며 응원하는 큰솔아이">
+        <form id="case-form" class="case-card">
+          <label for="case-text">지금 가장 마음에 걸리는 장면</label>
+          <textarea id="case-text" maxlength="1500" placeholder="예를 들면, 모둠활동에서 한 친구가 자꾸 빠져요. 아이들은 장난이었다고 하는데, 그 친구는 쉬는 시간에도 혼자 있네요."></textarea>
+          <fieldset class="choice-field"><legend>어떤 추천이 필요하세요?</legend><div class="mode-choice"><label><input type="radio" name="mode" value="lesson" checked><span><strong>40분 한 차시</strong><small>준비부터 마무리까지 수업 흐름</small></span></label><label><input type="radio" name="mode" value="activities"><span><strong>짧은 활동 모음</strong><small>상황에 맞춰 골라 쓰는 여러 활동</small></span></label></div></fieldset><div class="case-bottom"><span>학생 이름·연락처는 빼고 적어 주세요. 사례 문장은 서버로 전송하거나 저장하지 않아요.</span><button type="submit" class="button button-dark">큰솔아이와 살펴보기 <span aria-hidden="true">↗</span></button></div>
+        </form>
+      </div>
+      <div class="examples"><span>이렇게 시작해도 좋아요</span><button type="button" data-example="모둠에서 한 친구가 자꾸 제외되고 혼자 있어요. 서로 오해가 쌓인 것 같아요.">모둠에서 소외되는 친구</button><button type="button" data-example="발표 순서만 오면 아이가 긴장하고 참여를 피하려고 해요.">발표가 두려운 아이</button><button type="button" data-example="친구와 다툰 뒤 화가 나면 말을 끊고 충동적으로 행동해요.">다툼 뒤 감정 조절</button></div>
+      <div class="entry-footer"><span>① 지금 할 말과 행동</span><span>② 한 차시 또는 활동 모음</span><span>③ 자료와 근거</span></div>
+    </section>
+    <section id="questions" class="question-screen hidden" aria-live="polite"></section>
+    <section id="results" class="result-screen hidden" aria-live="polite"></section>
+    <footer class="site-footer">큰솔아이 연구의 M 자기 · B 관계 · T 공동체 · I 마음건강을 활용합니다. 교사의 판단과 학교의 보호 절차를 대신하지 않습니다. <a href="guide.html">자료 범위·개인정보·안전 안내</a></footer>
+  </main>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  
+
+<script src="data.js"></script><script src="lesson-plans.js"></script><script src="app.js"></script></body></html>
